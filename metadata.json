@@ -1,0 +1,5 @@
+{
+  "name": "STI 2025",
+  "description": "An enrollment processing system for the ICT Program Head of STI College Davao to manage student evaluations, track enrollment, and identify graduating candidates based on their Student Evaluation Records (SER).",
+  "requestFramePermissions": []
+}

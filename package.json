@@ -1,0 +1,12 @@
+{
+  "name": "sti-2025",
+  "description": "An enrollment processing system for the ICT Program Head of STI College Davao.",
+  "dependencies": {
+    "firebase": "^9.22.0",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^2.5.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "recharts": "^2.5.0"
+  }
+}
